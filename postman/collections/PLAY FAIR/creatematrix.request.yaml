@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/playfair/creatematrix"
+method: POST
+body:
+  type: json
+  content: '{ "key": "MONARCHY" }'
+order: 1000

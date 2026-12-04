@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/vigenere/decrypt"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"cipher_text\": \"HVVEDJ\",\r
+
+    \    \"key\": \"ABC\"\r
+
+    }"
+order: 2000
