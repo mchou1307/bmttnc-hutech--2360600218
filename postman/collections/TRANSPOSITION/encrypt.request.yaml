@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/transposition/encrypt"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"plain_text\": \"HUTECH\",\r
+
+    \    \"key\": \"3\"\r
+
+    }"
+order: 1000

@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/railfence/decrypt"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"cipher_text\": \"HCISUEHNVRIYTUET\",\r
+
+    \    \"key\": \"3\"\r
+
+    }"
+order: 2000

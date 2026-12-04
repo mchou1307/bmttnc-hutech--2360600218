@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/vigenere/encrypt"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"plain_text\": \"HUTECH\",\r
+
+    \    \"key\": \"ABC\"\r
+
+    }"
+order: 1000

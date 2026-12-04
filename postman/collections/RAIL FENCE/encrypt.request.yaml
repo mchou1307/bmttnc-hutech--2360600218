@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/railfence/encrypt"
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"plain_text\": \"HUTECHUNIVERSITY\",\r
+
+    \    \"key\": \"3\"\r
+
+    }"
+order: 1000
